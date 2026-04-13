@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1775748853888,
+    "email": "konusovaoksana80@gmail.com",
+    "password": "$2a$10$Cunu0/CFj2dRrU80y.kBxOH2ocVsiDUeoSIRsZ8EMkfIsOZo1.vW6",
+    "age": 27,
+    "createdAt": "2026-04-09T15:34:13.888Z"
+  },
+  {
+    "id": 1775810574197,
+    "email": "shelmaoksana@icloud.com",
+    "password": "$2a$10$SGgAQQSCiGdesZUKG7kTVeY7WWaVYCZTJIMp.woaSmDcKNK5ANpVS",
+    "age": 29,
+    "createdAt": "2026-04-10T08:42:54.197Z"
+  }
+]
